@@ -14,32 +14,46 @@ window.TALEGARD_CONFIG = {
 
   screenshots: [
     {
-      src: "assets/screenshots/01-frontier-town.svg",
-      captionHu: "1885-ös határvidéki település — Főutca, Saloon és petróleumlámpás alkonyat",
-      captionEn: "1885 Frontier Town — Main Street, Saloon, and lantern-lit dusk",
-      altHu: "Talegard 1885-ös határvidéki település előnézet",
-      altEn: "Talegard 1885 frontier town preview"
+      src: "assets/screenshots/01-main-street.webp",
+      captionHu: "1885-ös határvidéki főutca — Saloon, postaállomás és kovácsműhely aranyórában",
+      captionEn: "1885 Frontier Main Street — Saloon, town hall, and blacksmith at golden hour",
+      altHu: "Talegard 1885-ös határvidéki főutca játékbéli képernyőkép",
+      altEn: "Talegard 1885 frontier main street in-game screenshot"
     },
     {
-      src: "assets/screenshots/02-dynamic-sky-snow.svg",
-      captionHu: "Dinamikus égbolt, napszakváltás, hóesés és túlélési hőmérséklet",
-      captionEn: "Dynamic sky cycle, snowfall, and survival body temperature",
-      altHu: "Dinamikus égbolt és hóesés előnézet",
-      altEn: "Dynamic sky and snowfall preview"
+      src: "assets/screenshots/02-prairie-valley.webp",
+      captionHu: "Patakvölgy és fahíd — fenyőerdők, természetes domborzat és völgyközi vasútvonal",
+      captionEn: "Creek valley and timber trestle bridge — pine forests, canyons, and frontier railway",
+      altHu: "Talegard patakvölgy és vasúti fahíd játékbéli képernyőkép",
+      altEn: "Talegard creek valley and timber trestle bridge in-game screenshot"
     },
     {
-      src: "assets/screenshots/03-canyon-mine.svg",
-      captionHu: "Kanyon-bánya tárnái — szén-, vas-, réz-, ezüst- és aranykitermelés",
-      captionEn: "Canyon mine tunnels — coal, iron, copper, silver, and gold mining",
-      altHu: "Kanyon-bánya belső előnézet",
-      altEn: "Canyon mine interior preview"
+      src: "assets/screenshots/03-canyon-mine.webp",
+      captionHu: "Kanyon-barlangbánya — gerendázott bejárat és érclelőhelyek a vörös sziklapartban",
+      captionEn: "Canyon Mine — timber-framed entrance and ore veins carved into red sandstone bluffs",
+      altHu: "Talegard kanyon-barlangbánya bejárata játékbéli képernyőkép",
+      altEn: "Talegard canyon mine entrance in-game screenshot"
     },
     {
-      src: "assets/screenshots/04-launcher-client.svg",
-      captionHu: "Talegard Launcher — egyszeri telepítés és SHA-256 ellenőrzött automata frissítések",
-      captionEn: "Talegard Launcher — one-time setup and SHA-256 verified auto-updates",
-      altHu: "Talegard Launcher kliens előnézet",
-      altEn: "Talegard Launcher client preview"
+      src: "assets/screenshots/04-winter-snowfall.webp",
+      captionHu: "Dinamikus téli havazás — valós idejű hóesés és felhalmozódó hótakaró a településen",
+      captionEn: "Dynamic winter snowfall — real-time snowstorms and snow accumulation across town",
+      altHu: "Talegard havazás és hótakaró a városban játékbéli képernyőkép",
+      altEn: "Talegard snowy weather across frontier town in-game screenshot"
+    },
+    {
+      src: "assets/screenshots/05-starry-night.webp",
+      captionHu: "Csillagos éjszaka — kézzel gyulladó utcai petróleumlámpák a főutca mentén",
+      captionEn: "Starry frontier night — oil street lamps casting warm light along Main Street",
+      altHu: "Talegard csillagos éjszaka petróleumlámpákkal játékbéli képernyőkép",
+      altEn: "Talegard starry night with oil street lamps in-game screenshot"
+    },
+    {
+      src: "assets/screenshots/06-train-depot.webp",
+      captionHu: "Vasútállomás és teherkocsik — gőzmozdony, faállomás és szekerek a határvidék szélén",
+      captionEn: "Train Depot & wagons — steam locomotive, freight siding, and timber depot",
+      altHu: "Talegard vasútállomás és gőzmozdony játékbéli képernyőkép",
+      altEn: "Talegard train depot and locomotive in-game screenshot"
     }
   ]
 };

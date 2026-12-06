@@ -1,7 +1,12 @@
-# Képernyőképek cseréje / Replacing Gallery Screenshots
+# Talegard Screenshots
 
-Ez a mappa jelenleg 4 SVG helyőrzőt tartalmaz. Valódi játékon belüli képernyőképekre (PNG, JPG vagy WebP, ajánlott 16:9 arány, pl. `1920x1080` vagy `1280x720`) az alábbi módon cserélheted őket:
+Valódi játékon belüli 16:9 képernyőképek (`1280×720`, `.webp`), automatikusan rögzítve a privát repó `scripts/capture_web_screenshots.gd` szkriptjével:
 
-1. Másold be a képeidet ebbe a mappába (pl. `01-frontier-town.webp`, `02-dynamic-sky-snow.webp`, `03-canyon-mine.webp`, `04-launcher-client.webp`).
-2. Nyisd meg a `../../js/site-config.js` fájlt, és módosítsd a `screenshots` tömbben a `src` (valamint opcionálisan a `captionHu` / `captionEn`) mezőket az új fájlnevekre.
-3. Töröld a régi `.svg` helyőrzőket, majd commitold és pushold a változtatást a `main` ágra.
+- `01-main-street.webp` — 1885-ös határvidéki főutca aranyórában
+- `02-prairie-valley.webp` — Patakvölgy és vasúti fahíd
+- `03-canyon-mine.webp` — Kanyon-barlangbánya bejárata
+- `04-winter-snowfall.webp` — Dinamikus havazás és hótakaró
+- `05-starry-night.webp` — Csillagos éjszaka és utcai petróleumlámpák
+- `06-train-depot.webp` — Vasútállomás és gőzmozdony
+
+A feliratokat és fájlhivatkozásokat a `js/site-config.js` `screenshots` tömbje kezeli.
