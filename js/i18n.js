@@ -14,45 +14,45 @@ window.TALEGARD_I18N = {
     navLegal: "Jogi infók",
     heroBadge: "18+ Zárt Playtest • Korlátozott Whitelist",
     heroSubtitle: "1885. október. Amerikai határvidék. Merülj el egy szövegközpontú, többnyelvű, közösségvezérelt vadnyugati szerepjátékban.",
-    heroDesc: "A Talegard egy 3D-s, alacsony gépigényű, klasszikus hangulatú text-RP világ, ahol minden cselekedetnek, bűntettnek, bányászott rögnek és kimondott szónak súlya van — valós idejű 4 nyelvű IC fordítással és dedikált Launcherrel.",
+    heroDesc: "A Talegard egy 3D-s, klasszikus hangulatú vadnyugati text-RP világ, ahol minden döntésnek, cselekedetnek és kimondott szónak súlya van — valós idejű 4 nyelvű játékon belüli fordítással és egyszeri telepítésű Launcherrel.",
     ctaDownload: "Launcher letöltése",
     ctaDiscord: "Discord szerver",
-    heroPrivacyNote: "100% sütimentes oldal • Nincs analitika vagy külső követés • EU-alapú adatvédelem",
+    heroPrivacyNote: "100% sütimentes oldal • Nincs analitika vagy külső követés • Európai adatvédelem",
 
     aboutTitle: "A Talegard világáról",
     aboutLead: "Hat alappillér, amelyre a zárt playtest épül:",
     pillars: [
       {
         title: "Hardcore Text-RP",
-        body: "Mélységi szerepjáték /me, /do, /place 3D jelenetleírásokkal, látható /status állapotokkal és karakterlap-rendszerrel — voice-kaosz nélkül, tiszta történetmeséléssel."
+        body: "Mély történetmesélés és valódi szerepjáték (/me, /do, /place 3D jelenetleírásokkal és /status állapotokkal), ahol minden döntésnek és kimondott szónak tartós nyoma marad a világban."
       },
       {
-        title: "4 nyelvű valós idejű IC fordítás",
-        body: "Magyar (HU), angol (EN), német (DE) és spanyol (ES) játékosok közös világban játszhatnak szerveroldali DeepL IC fordítással, miközben az OOC (/b) és a privát /pm üzenetek soha nem hagyják el a játékszervert."
+        title: "4 nyelvű valós idejű élmény",
+        body: "Magyar (HU), angol (EN), német (DE) és spanyol (ES) játékosok közös világban játszhatnak automatikus játékon belüli fordítással, miközben a privát és OOC beszélgetések érintetlenek maradnak."
       },
       {
-        title: "1885-ös túlélés és dinamikus időjárás",
-        body: "Nappalok és fagyos éjszakák, dinamikus hóesés, éhség, szomjúság, testhőmérséklet, bányászat a Kanyon-bányában, aranymosás, vadászat, horgászat és tábortűznél sütés."
+        title: "Élő határvidék és túlélés",
+        body: "Nappalok és fagyos éjszakák, dinamikus hóesés, éhség, szomjúság, testhőmérséklet, bányászat a hegyi tárnákban, aranymosás, vadászat, horgászat és tábortűznél sütés."
       },
       {
-        title: "Alacsony gépigény (2 GB VRAM / 60+ FPS)",
-        body: "A játék alapértelmezetten az Alacsony preseten indul, hogy régebbi laptopokon, integrált vagy 2 GB-os GPU-kon és Steam Decken is simán fusson."
+        title: "Barátságos gépigény",
+        body: "Régebbi laptopokon és Steam Decken is gördülékenyen fut, az indításkor elérhető könnyített grafikai módnak köszönhetően."
       },
       {
-        title: "Beépített automata frissítéses Launcher",
-        body: "Egyszeri Launcher letöltés után a kliens magától letölti, SHA-256 hash-sel ellenőrzi és atomikusan frissíti a játékot — a beállításaid és naplóid érintetlenül maradnak."
+        title: "Egyszerű, automatikus frissítés",
+        body: "Elég egyszer letölteni a Talegard Launchert, utána minden játékfrissítést magától intéz — a beállításaid és naplóid érintetlenül maradnak."
       },
       {
-        title: "Titkosított (ENet DTLS) és GDPR-központú",
-        body: "Frankfurtban futó EU játékszerver ENet DTLS 1.2+ tanúsítvánnyal, West EU Supabase RLS adatbázissal és átlátható, kötelező helyi Session Chat Loggal."
+        title: "Biztonság és adatvédelem",
+        body: "Európai szerverek, sütimentes weboldal és átlátható, játékosbarát adatkezelés — minden részlet tisztán olvasható a külön Jogi és Adatkezelési oldalon."
       }
     ],
 
     galleryTitle: "Képgaléria",
-    galleryLead: "Pillanatképek a Talegard 1885-ös határvidékéről és a kliensről (kattints a nagyításhoz):",
+    galleryLead: "Pillanatképek a Talegard 1885-ös határvidékéről (kattints a nagyításhoz):",
 
     joinTitle: "Csatlakozás 4 lépésben (Discord Whitelist)",
-    joinLead: "A zárt playtest kizárólag 18. életévüket betöltött játékosok számára érhető el, whitelist jóváhagyással.",
+    joinLead: "A zárt playtest kizárólag 18. életévüket betöltött játékosok számára érhető el, közösségi whitelist jóváhagyással.",
     steps: [
       {
         num: "01",
@@ -62,7 +62,7 @@ window.TALEGARD_I18N = {
       {
         num: "02",
         title: "Fiók regisztrálása a Launcherben",
-        body: "Indítsd el a Launchert, regisztrálj érvényes e-mail címmel, fogadd el a 18+ korhatár-nyilatkozatot, az Adatkezelési Tájékoztatót és a Playtest ToS-t, majd erősítsd meg az e-mailedet."
+        body: "Indítsd el a Launchert, regisztrálj érvényes e-mail címmel, fogadd el a 18+ korhatár-nyilatkozatot, az Adatkezelési Tájékoztatót és a Playtest Feltételeket, majd erősítsd meg az e-mailedet."
       },
       {
         num: "03",
@@ -82,46 +82,46 @@ window.TALEGARD_I18N = {
     dlLatestVersionLabel: "Legfrissebb kiadás:",
     dlReleaseDateLabel: "Kiadás dátuma:",
     dlFileSizeLabel: "Csomag mérete:",
-    dlLoading: "Legfrissebb kiadás adatainak lekérése a GitHub Releases API-ból...",
+    dlLoading: "Legfrissebb kiadás adatainak betöltése...",
     dlFallbackTitle: "Az első zárt playtest kiadás hamarosan elérhető",
-    dlFallbackBody: "A nyilvános Release csomag feltöltése folyamatban van, vagy a GitHub API jelenleg átmenetileg nem érhető el. Nézd meg közvetlenül a kiadási oldalt:",
-    dlFallbackBtn: "GitHub Releases megnyitása",
+    dlFallbackBody: "A nyilvános kiadás feltöltése folyamatban van, vagy átmenetileg nem érhető el a kiadási lista. Nézd meg közvetlenül a kiadási oldalt:",
+    dlFallbackBtn: "Kiadási oldal megnyitása",
     dlDownloadBtnPrefix: "Talegard Launcher letöltése — ",
     dlPlatformGuides: {
       windows: {
         title: "Windows 10 / 11 telepítési útmutató",
         steps: [
           "Töltsd le a Windows .zip csomagot és csomagold ki egy saját mappába (pl. C:\\Games\\TalegardLauncher\\).",
-          "Indítsd el a TalegardLauncher.exe fájlt.",
-          "Ha a Windows SmartScreen figyelmeztet az új aláíratlan playtest binárisra: kattints a „További információ” → „Futtatás mindenképp” gombra."
+          "Indítsd el a Talegard-Launcher.exe fájlt.",
+          "Ha a Windows SmartScreen figyelmeztet a playtest alkalmazásra: kattints a „További információ” → „Futtatás mindenképp” gombra."
         ]
       },
       linux: {
         title: "Linux (x86_64) telepítési útmutató",
         steps: [
           "Töltsd le és csomagold ki a Linux archívumot egy írható mappába (pl. ~/Games/TalegardLauncher).",
-          "Adj futtatási jogot a binárisnak terminálban: chmod +x TalegardLauncher.x86_64",
-          "Indítsd el: ./TalegardLauncher.x86_64 (a letöltött játék futtatási jogát a Launcher automatikusan beállítja)."
+          "Adj futtatási jogot az indítónak terminálban: chmod +x Talegard-Launcher.x86_64",
+          "Indítsd el: ./Talegard-Launcher.x86_64 (a letöltött játékot a Launcher automatikusan indíthatóvá teszi)."
         ]
       },
       steamos: {
         title: "SteamOS / Steam Deck telepítési útmutató",
         steps: [
           "Válts Desktop Mode-ra (Steam gomb → Power → Switch to Desktop).",
-          "Csomagold ki a Linux Launchert pl. a /home/deck/Games/Talegard mappába, és adj +x jogot a binárisnak.",
-          "Futtathatod natívan Linuxon, vagy add hozzá Steamhez „Add a Non-Steam Game” opcióval (Gaming Mode-ban az Alacsony grafikai preset 60 FPS körüli futást céloz)."
+          "Csomagold ki a Linux Launchert pl. a /home/deck/Games/Talegard mappába, és adj futtatási jogot a Talegard-Launcher.x86_64 fájlnak.",
+          "Futtathatod natívan Linuxon, vagy add hozzá Steamhez „Add a Non-Steam Game” opcióval."
         ]
       },
       macos: {
         title: "macOS (Apple Silicon / Intel) telepítési útmutató",
         steps: [
           "Töltsd le és csomagold ki a macOS csomagot az Applications vagy egy tetszőleges mappába.",
-          "Mivel a zárt playtest build még nem rendelkezik fizetős Apple Developer Notarization aláírással, első indítás előtt futtasd terminálban: xattr -cr TalegardLauncher.app",
+          "Első indítás előtt (mivel a zárt playtest kiadás még nem rendelkezik fizetős Apple fejlesztői aláírással) futtasd terminálban: xattr -cr Talegard-Launcher.app",
           "Alternatívaként: Jobb klikk az alkalmazásra → Megnyitás, vagy Rendszerbeállítások → Adatvédelem és biztonság → „Megnyitás mindenképp”."
         ]
       }
     },
-    sysReqTitle: "Rendszerkövetelmények (2 GB VRAM / 60+ FPS Alacsony preset)",
+    sysReqTitle: "Rendszerkövetelmények",
     sysReqHeaders: ["Komponens", "Minimum (Alacsony preset, 60+ FPS cél)", "Ajánlott (Közepes / Magas)"],
     sysReqRows: [
       ["Operációs rendszer", "Windows 10 64-bit, Linux 64-bit, SteamOS 3+, macOS 12+", "Windows 11 / modern Linux 64-bit / macOS 14+"],
@@ -132,48 +132,48 @@ window.TALEGARD_I18N = {
     ],
 
     changelogTitle: "Élő Változásnapló",
-    changelogLead: "A legutóbbi publikus kiadások automatikusan a GitHub Releases felületről betöltve:",
+    changelogLead: "A legutóbbi kiadások automatikusan frissülő változáslistája:",
     changelogEmpty: "Jelenleg még nincs publikált kiadás — az első zárt playtest verzió megjelenésekor itt automatikusan megjelennek a jegyzetek.",
 
     faqTitle: "Gyakran Ismételt Kérdések (GYIK)",
     faqs: [
       {
         q: "Milyen erős gép kell a Talegardhoz?",
-        a: "A játék alapértelmezetten Alacsony grafikai presettel indul, amely kifejezetten 2 GB VRAM-os régebbi kártyákra, integrált GPU-kra és Steam Deckre van optimalizálva (60+ FPS keret)."
+        a: "A játék barátságos gépigénnyel készül, alapértelmezetten könnyített grafikai módban indul, így régebbi laptopokon és Steam Decken is gördülékenyen fut. A pontos értékeket fent a Rendszerkövetelmények táblázatban találod."
       },
       {
         q: "Miért zárt és 18+ a playtest?",
-        a: "A vadnyugati szerepjáték érett, súlyosabb témákat (bűnözés, igazságszolgáltatás, túlélés) is feldolgoz, emellett a zárt playtest alatt szoros közösségi visszajelzéssel finomítjuk a rendszereket."
+        a: "A vadnyugati szerepjáték komolyabb, felnőtt témákat (bűnözés, igazságszolgáltatás, túlélés) is feldolgoz, emellett a zárt playtest alatt a közösség visszajelzéseivel finomítjuk a világot és a rendszereket."
       },
       {
         q: "Hogyan működik az automata frissítés?",
-        a: "Elég egyszer letölteni a Talegard Launchert. Induláskor ellenőrzi a legújabb kiadást, letölti a ZIP csomagot, blokkonként ellenőrzi a SHA-256 lenyomatát, majd biztonságos atomi cserével frissíti a játékot."
+        a: "Elég egyszer letöltened a Talegard Launchert. Indításkor automatikusan ellenőrzi az új verziókat, letölti a frissítést és sértetlenül frissíti a játékot a beállításaid megtartásával."
       },
       {
-        q: "Miért kötelező a helyi Session Chat Log?",
-        a: "Minden munkamenetről a saját gépeden készül egy eredeti (DeepL fordítás előtti) szövegnapló a Dokumentumok/Talegard/logs mappába (vagy a Launcherben választott mappába). Így moderációs vitánál vagy RP visszakeresésnél mindig megvan a hiteles helyi nyers napló."
+        q: "Miért készül helyi Session Chat Log?",
+        a: "Minden munkamenetről a saját gépeden készül egy eredeti szöveges beszélgetési napló a Dokumentumok/Talegard/logs mappába (vagy a Launcherben választott helyre), hogy szerepjáték-visszaolvasáshoz vagy moderációs kérdésnél mindig meglegyen a pontos jegyzőkönyv."
       },
       {
         q: "Lehet streamelni vagy videót/képernyőképet készíteni?",
         a: "Igen! A játékmenet szabadon streamelhető és megosztható, amíg nem hozol nyilvánosságra más játékosokról szóló privát OOC (/b), /pm vagy /report adatokat."
       },
       {
-        q: "Hogyan kezelitek a személyes adataimat (GDPR)?",
-        a: "Minden szerver és adatbázis az EU-ban (Frankfurt / Írország) fut, szigorú RLS védelemmel és ENet DTLS titkosítással. Ez a weboldal sütiket és követőkódokat egyáltalán nem használ. Önkéntes adattörlés bármikor kérhető e-mailben."
+        q: "Hogyan kezelitek a személyes adataimat?",
+        a: "Európai szervereket használunk, ez a weboldal pedig egyáltalán nem alkalmaz sütiket vagy külső nyomkövetőket. Minden részletes tudnivalót és adattörlési lehetőséget megtalálsz a külön Jogi és Adatkezelési oldalon."
       }
     ],
 
     legalSummaryTitle: "Jogi Információk és Adatvédelem",
-    legalSummaryDesc: "A teljes Adatkezelési Tájékoztató (GDPR), a Playtest Felhasználási Feltételek (ToS) és a Nyílt forráskódú licencek (LICENSES.txt) külön, közvetlenül linkelhető oldalakon olvashatók:",
+    legalSummaryDesc: "A teljes Adatkezelési Tájékoztató (GDPR), a Playtest Felhasználási Feltételek (ToS) és a Nyílt forráskódú licencek külön, közvetlenül linkelhető oldalakon olvashatók:",
     legalBtnPrivacy: "Adatkezelési Tájékoztató (GDPR)",
     legalBtnTos: "Playtest Felhasználási Feltételek (ToS)",
-    legalBtnLicenses: "Nyílt forráskódú licencek (LICENSES.txt)",
+    legalBtnLicenses: "Nyílt forráskódú licencek",
     legalBackHome: "← Vissza a főoldalra",
 
     legalPageHeading: "Jogi Dokumentáció — Talegard",
     legalPrivacyHeading: "1. Adatkezelési Tájékoztató (GDPR)",
     legalTosHeading: "2. Playtest Felhasználási Feltételek (ToS)",
-    legalLicensesHeading: "3. Nyílt forráskódú licencek (LICENSES.txt)",
+    legalLicensesHeading: "3. Nyílt forráskódú licencek",
     legalPrivacyBody: [
       {
         h: "Adatkezelő és Kapcsolat",
@@ -184,20 +184,20 @@ window.TALEGARD_I18N = {
         ]
       },
       {
-        h: "EU Infrastruktúra és Adatbiztonság",
+        h: "Európai Adatkezelés és Biztonság",
         items: [
-          "Adatbázis és Auth: Supabase (West EU – Írország), szigorított Row Level Security (RLS) védelemmel; az e-mail címed kizárólag a saját fiókod és a szerver számára érhető el.",
-          "Játékszerver: EU-ban (Frankfurt) működő dedikált szerver. A játékos-kapcsolat ENet DTLS 1.2+ tanúsítvánnyal titkosított.",
-          "Munkamenet-token: A 'Maradj bejelentkezve' alapértelmezetten KI van kapcsolva; kikapcsolt állapotban vagy kijelentkezéskor semmilyen belépési token nem marad a lemezre mentve."
+          "Fiók- és játékadatok: Az Európai Unió területén működő szervereken és adatbázisban tárolva, szigorú jogosultsági elkülönítéssel; az e-mail címed kizárólag a saját fiókod és az üzemeltetés számára hozzáférhető.",
+          "Kapcsolatvédelem: A kliens és az európai játékszerver közötti kommunikáció végpontok között titkosított csatornán zajlik.",
+          "Munkamenet-kezelés: A „Maradj bejelentkezve” opció alapértelmezetten ki van kapcsolva; kikapcsolt állapotban vagy kijelentkezéskor nem marad belépési token a lemezen."
         ]
       },
       {
-        h: "Chat, DeepL Fordítás és Naplózás",
+        h: "Chat, Valós Idejű Fordítás és Naplózás",
         items: [
-          "DeepL Free API: A szerveroldali fordító kizárólag IC szövegeket (beszéd, /me, /do, /place, /status, /setdesc, Hirdetőfal, /ad) továbbít fordításra; a cache bejegyzések 30 nap után automatikusan törlődnek.",
-          "A közeli OOC (/b) üzenetek és a privát admin /pm üzenetek SOHA nem kerülnek kiküldésre a DeepL API-nak.",
-          "Kötelező helyi Session Chat Log: A kliens a saját gépeden naplózza az eredeti (DeepL előtti) szövegeket; a visszavont üzenetek [VISSZAVONVA] jelöléssel maradnak a naplóban.",
-          "Hirdetőfal moderáció: A névtelen/illegális hirdetések valódi szerzője moderációs okokból rögzítésre kerül az adminisztrátorok számára."
+          "Automatikus IC fordítás: Kizárólag a szerepjátékos (IC) szövegek kerülnek gépi fordításra, átmeneti gyorsítótárazással (legfeljebb 30 napos megőrzéssel).",
+          "Privát és OOC védelem: A közeli OOC (/b) üzenetek és a privát admin /pm beszélgetések soha nem hagyják el a játékszervert és nem kerülnek külső fordítóhoz.",
+          "Helyi Session Chat Log: A kliens a saját gépeden őrzi meg a játékmenet nyers szövegét; a visszavont sorok [VISSZAVONVA] jelöléssel kerülnek rögzítésre.",
+          "Hirdetőfal moderáció: A névtelen vagy illegális játékon belüli hirdetések valódi szerzője moderációs okokból visszakereshető az adminisztrátorok számára."
         ]
       },
       {
@@ -215,7 +215,7 @@ window.TALEGARD_I18N = {
           "Korhatár: A regisztrációval és használattal igazolod, hogy betöltötted a 18. életévedet.",
           "Rugalmas Playtest Időtartam: A zárt playtest tervezett időtartama kb. 2 hónap, amelyet az üzemeltető előzetes értesítéssel lerövidíthet vagy meghosszabbíthat.",
           "Streamelés és Képernyőképek: A játékmenet szabadon streamelhető és megosztható képernyőképeken/videókon, feltéve hogy más játékosok privát OOC, /pm vagy /report adatai nem kerülnek nyilvánosságra.",
-          "Magatartás és Moderáció: Tilos a csalás, a hálózati/biztonsági megkerülés, valamint más játékosok személyes adatainak nyilvános közzététele. Az üzemeltető a playtest alatt jogosult a whitelist visszavonására szabályszegés esetén."
+          "Magatartás és Moderáció: Tilos a csalás, a biztonsági korlátok megkerülése, valamint más játékosok személyes adatainak nyilvános közzététele. Az üzemeltető a playtest alatt jogosult a whitelist visszavonására szabályszegés esetén."
         ]
       }
     ],
@@ -236,55 +236,55 @@ window.TALEGARD_I18N = {
     navLegal: "Legal",
     heroBadge: "18+ Closed Playtest • Limited Whitelist",
     heroSubtitle: "October 1885. The American Frontier. Immerse yourself in a text-first, multilingual, community-driven Wild West roleplay world.",
-    heroDesc: "Talegard is a lightweight 3D text-RP world built for low-spec hardware where every action, crime, mined nugget, and spoken word carries weight — powered by real-time 4-language IC translation and a dedicated Launcher.",
+    heroDesc: "Talegard is a classic-spirited 3D Wild West text-RP world where every choice, deed, and spoken line matters — complete with real-time 4-language in-game translation and a single-setup Launcher.",
     ctaDownload: "Download Launcher",
     ctaDiscord: "Discord Server",
-    heroPrivacyNote: "100% cookie-free site • Zero analytics or external trackers • EU-based data protection",
+    heroPrivacyNote: "100% cookie-free site • Zero analytics or external trackers • European privacy standards",
 
     aboutTitle: "About Talegard",
     aboutLead: "Six core pillars behind the closed playtest:",
     pillars: [
       {
         title: "Hardcore Text-RP",
-        body: "Deep roleplay with /me, /do, /place 3D scene notes, visible /status tags, and character sheets — pure storytelling without voice chaos."
+        body: "Deep storytelling and grounded roleplay (/me, /do, /place scene notes, and /status markers) where every decision and spoken word carries lasting weight."
       },
       {
-        title: "4-Language Real-Time IC Translation",
-        body: "Hungarian (HU), English (EN), German (DE), and Spanish (ES) players share the same frontier via server-side DeepL IC translation, while OOC (/b) and private /pm never leave the game server."
+        title: "4-Language Real-Time Experience",
+        body: "Hungarian (HU), English (EN), German (DE), and Spanish (ES) players share one living frontier with automatic in-game translation, while private and OOC conversations remain untouched."
       },
       {
-        title: "1885 Survival & Dynamic Weather",
-        body: "Day/night cycles, dynamic snowfall, hunger, thirst, body warmth, canyon mining, gold panning, hunting, fishing, and campfire cooking."
+        title: "Living Frontier & Survival",
+        body: "Sunlight days and freezing nights, dynamic snowfall, hunger, thirst, warmth, mountain mining, gold panning, hunting, fishing, and campfire cooking."
       },
       {
-        title: "Low Hardware Footprint (2 GB VRAM / 60+ FPS)",
-        body: "Defaults to the Low graphics preset out of the box so older laptops, 2 GB GPUs, and Steam Deck run smoothly."
+        title: "Friendly Hardware Footprint",
+        body: "Runs smoothly on older laptops and Steam Deck out of the box thanks to a lightweight default graphics mode."
       },
       {
-        title: "Dedicated Auto-Updating Launcher",
-        body: "Download the Launcher once — it automatically fetches updates, verifies SHA-256 checksums, and performs safe atomic upgrades without touching your settings or logs."
+        title: "Simple Automatic Updates",
+        body: "Download the Talegard Launcher once — from there it fetches and applies every game update automatically while keeping your settings and logs intact."
       },
       {
-        title: "Encrypted (ENet DTLS) & Privacy-First",
-        body: "EU game server in Frankfurt with ENet DTLS 1.2+ certificate pinning, West EU Supabase RLS database, and mandatory local Session Chat Logging."
+        title: "Security & Privacy",
+        body: "European servers, a zero-cookie website, and transparent data handling — all details are available on the dedicated Legal & Privacy page."
       }
     ],
 
     galleryTitle: "Gallery",
-    galleryLead: "Snapshots from the 1885 frontier and the Talegard Launcher (click any card to enlarge):",
+    galleryLead: "Snapshots from the 1885 frontier of Talegard (click any card to enlarge):",
 
     joinTitle: "Join in 4 Steps (Discord Whitelist)",
-    joinLead: "The closed playtest is strictly restricted to players aged 18+ with approved whitelist access.",
+    joinLead: "The closed playtest is strictly restricted to players aged 18+ with approved community whitelist access.",
     steps: [
       {
         num: "01",
         title: "Download Talegard Launcher",
-        body: "Download the Talegard Launcher for your OS below. It is a one-time setup — the Launcher installs and keeps the game client updated automatically."
+        body: "Download the Talegard Launcher for your OS below. It is a one-time setup — the Launcher installs and keeps the game updated automatically."
       },
       {
         num: "02",
         title: "Register Your Account in the Launcher",
-        body: "Open the Launcher, register with a valid email, confirm the 18+ age requirement, Privacy Notice, and Playtest ToS, and verify your email."
+        body: "Open the Launcher, register with a valid email, confirm the 18+ age requirement, Privacy Notice, and Playtest Terms, and verify your email."
       },
       {
         num: "03",
@@ -294,7 +294,7 @@ window.TALEGARD_I18N = {
       {
         num: "04",
         title: "Launch the Game",
-        body: "Once approved, click “Launch Game” inside the Launcher, create your character, and connect via the Server Browser!"
+        body: "Once approved, click “Launch Game” inside the Launcher, create your character, and connect through the Server Browser!"
       }
     ],
     joinDiscordBtn: "Open Discord Server (Whitelist)",
@@ -304,17 +304,17 @@ window.TALEGARD_I18N = {
     dlLatestVersionLabel: "Latest Release:",
     dlReleaseDateLabel: "Released:",
     dlFileSizeLabel: "Package Size:",
-    dlLoading: "Fetching latest release metadata from GitHub Releases API...",
+    dlLoading: "Loading latest release details...",
     dlFallbackTitle: "First closed playtest release coming soon",
-    dlFallbackBody: "The first public release package is being prepared, or the GitHub API is temporarily unavailable. Check the releases page directly:",
-    dlFallbackBtn: "Open GitHub Releases",
+    dlFallbackBody: "The public release package is being prepared, or the release feed is temporarily unavailable. Check the releases page directly:",
+    dlFallbackBtn: "Open Releases Page",
     dlDownloadBtnPrefix: "Download Talegard Launcher — ",
     dlPlatformGuides: {
       windows: {
         title: "Windows 10 / 11 Install Guide",
         steps: [
           "Download the Windows .zip archive and extract it into its own folder (e.g. C:\\Games\\TalegardLauncher\\).",
-          "Run TalegardLauncher.exe.",
+          "Run Talegard-Launcher.exe.",
           "If Windows SmartScreen warns about an unsigned playtest binary, click “More info” → “Run anyway”."
         ]
       },
@@ -322,28 +322,28 @@ window.TALEGARD_I18N = {
         title: "Linux (x86_64) Install Guide",
         steps: [
           "Download and extract the Linux archive into a writable directory (e.g. ~/Games/TalegardLauncher).",
-          "Make the binary executable: chmod +x TalegardLauncher.x86_64",
-          "Launch via ./TalegardLauncher.x86_64 (the Launcher automatically sets +x permissions on downloaded game updates)."
+          "Make the launcher executable: chmod +x Talegard-Launcher.x86_64",
+          "Launch via ./Talegard-Launcher.x86_64 (downloaded game builds are marked executable automatically)."
         ]
       },
       steamos: {
         title: "SteamOS / Steam Deck Install Guide",
         steps: [
           "Switch to Desktop Mode (Steam button → Power → Switch to Desktop).",
-          "Extract the Linux Launcher into e.g. /home/deck/Games/Talegard and mark it executable (+x).",
-          "Run natively or add it via Steam → “Add a Non-Steam Game” (Low default preset targets smooth 60 FPS in Gaming Mode)."
+          "Extract the Linux Launcher into e.g. /home/deck/Games/Talegard and mark Talegard-Launcher.x86_64 executable (+x).",
+          "Run natively or add it via Steam → “Add a Non-Steam Game”."
         ]
       },
       macos: {
         title: "macOS (Apple Silicon / Intel) Install Guide",
         steps: [
           "Download and extract the macOS package into Applications or a local folder.",
-          "Because closed playtest builds are not yet Apple-notarized, clear quarantine before first run: xattr -cr TalegardLauncher.app",
+          "Because closed playtest builds are not yet Apple-notarized, clear quarantine before first run: xattr -cr Talegard-Launcher.app",
           "Alternatively: Right-click the app → Open, or System Settings → Privacy & Security → “Open Anyway”."
         ]
       }
     },
-    sysReqTitle: "System Requirements (2 GB VRAM / 60+ FPS Low Preset)",
+    sysReqTitle: "System Requirements",
     sysReqHeaders: ["Component", "Minimum (Low Preset, 60+ FPS Target)", "Recommended (Medium / High)"],
     sysReqRows: [
       ["Operating System", "Windows 10 64-bit, Linux 64-bit, SteamOS 3+, macOS 12+", "Windows 11 / Modern Linux 64-bit / macOS 14+"],
@@ -354,48 +354,48 @@ window.TALEGARD_I18N = {
     ],
 
     changelogTitle: "Live Changelog",
-    changelogLead: "Recent public releases loaded live from GitHub Releases:",
+    changelogLead: "Recent public releases and player patch notes:",
     changelogEmpty: "No published releases yet — release notes will appear here automatically once the first closed playtest build is live.",
 
     faqTitle: "Frequently Asked Questions (FAQ)",
     faqs: [
       {
         q: "What hardware do I need to run Talegard?",
-        a: "The game defaults to the Low graphics preset, tuned specifically for 2 GB VRAM GPUs, integrated graphics, older laptops, and Steam Deck targeting 60+ FPS."
+        a: "Talegard starts in a lightweight graphics mode out of the box so older laptops and Steam Deck run smoothly. Exact specifications are listed in the System Requirements table above."
       },
       {
         q: "Why is this a closed 18+ playtest?",
-        a: "Wild West roleplay covers mature frontier themes (crime, law enforcement, survival), and a closed whitelist lets us refine gameplay systems closely with testers."
+        a: "Wild West roleplay explores mature frontier themes (crime, law enforcement, survival), and a closed whitelist lets us refine the world closely with community testers."
       },
       {
         q: "How does the auto-updater work?",
-        a: "You only download the Talegard Launcher once. On launch, it checks the latest manifest, downloads the game archive, verifies its SHA-256 hash chunk-by-chunk, and atomically swaps the game directory."
+        a: "You only download the Talegard Launcher once. Whenever you open it, the Launcher checks for updates and seamlessly brings your game client up to date while preserving your settings."
       },
       {
-        q: "Why is the local Session Chat Log mandatory?",
-        a: "Each session writes raw, pre-translation IC and OOC logs locally to Documents/Talegard/logs (or your custom folder set in the Launcher) so you always retain an accurate record for moderation or RP review."
+        q: "Why is the local Session Chat Log kept?",
+        a: "Each session writes raw pre-translation dialogue logs locally to Documents/Talegard/logs (or your chosen folder) so you always retain a faithful record for RP reference or moderation reviews."
       },
       {
         q: "Can I stream or share screenshots/videos?",
-        a: "Yes! Streaming and screenshots are permitted as long as you do not expose other players' private OOC (/b), /pm, or /report information."
+        a: "Yes! Streaming and screenshots are welcome as long as you do not expose other players' private OOC (/b), /pm, or /report information."
       },
       {
-        q: "How is my personal data protected (GDPR)?",
-        a: "All servers and databases operate within the EU (Frankfurt / Ireland) using strict RLS and ENet DTLS encryption. This website uses zero cookies and zero third-party trackers. Voluntary erasure can be requested anytime by email."
+        q: "How is my personal data protected?",
+        a: "We operate on European servers, and this website uses zero cookies or third-party trackers. Full privacy and erasure details are documented on the dedicated Legal & Privacy page."
       }
     ],
 
     legalSummaryTitle: "Legal Information & Privacy",
-    legalSummaryDesc: "Read the full GDPR Privacy Notice, Playtest Terms of Service (ToS), and Third-Party Open Source Licenses (LICENSES.txt) via direct anchor links:",
+    legalSummaryDesc: "Read the full GDPR Privacy Notice, Playtest Terms of Service (ToS), and Third-Party Open Source Licenses via direct anchor links:",
     legalBtnPrivacy: "Privacy Notice (GDPR)",
     legalBtnTos: "Playtest Terms of Service (ToS)",
-    legalBtnLicenses: "Open Source Licenses (LICENSES.txt)",
+    legalBtnLicenses: "Open Source Licenses",
     legalBackHome: "← Back to Home",
 
     legalPageHeading: "Legal Documentation — Talegard",
     legalPrivacyHeading: "1. Privacy Notice (GDPR)",
     legalTosHeading: "2. Playtest Terms of Service (ToS)",
-    legalLicensesHeading: "3. Open Source Licenses (LICENSES.txt)",
+    legalLicensesHeading: "3. Open Source Licenses",
     legalPrivacyBody: [
       {
         h: "Data Controller & Contact",
@@ -406,20 +406,20 @@ window.TALEGARD_I18N = {
         ]
       },
       {
-        h: "EU Infrastructure & Security",
+        h: "European Hosting & Security",
         items: [
-          "Database & Auth: Supabase (West EU – Ireland) with strict Row Level Security; your email address is readable only by your own account and the dedicated server.",
-          "Game Server: EU-based dedicated server (Frankfurt), secured via ENet DTLS 1.2+ certificate pinning.",
-          "Client Session Tokens: 'Keep me signed in' defaults to OFF; when unchecked or upon sign-out, no access/refresh tokens are saved on disk."
+          "Account & Game Data: Stored on European Union servers and databases with strict access isolation; your email address is accessible only to your own account and essential operations.",
+          "Transport Protection: Client-to-server traffic uses encrypted end-to-end transport.",
+          "Session Persistence: 'Keep me signed in' defaults to OFF; when unchecked or upon sign-out, no session tokens remain saved on disk."
         ]
       },
       {
-        h: "Chat, DeepL Translation & Logging",
+        h: "Chat, Real-Time Translation & Logging",
         items: [
-          "DeepL Free API: Server-side translation is used only for IC dialogue, /me, /do, /place, /status, /setdesc, Notice Board, and /ad (30-day cache TTL).",
-          "Proximity OOC (/b) and private admin /pm messages are NEVER sent to the DeepL API.",
-          "Mandatory Local Session Log: Stored locally with original pre-DeepL text and [VISSZAVONVA] (recalled) markers.",
-          "Notice Board Moderation: Anonymous/illegal notices retain the real author internally for server moderation."
+          "Automatic IC Translation: Only in-character roleplay text is sent for automated translation, using short-lived caching (30 days maximum).",
+          "Private & OOC Safeguard: Proximity OOC (/b) and private admin /pm messages never leave the game server for translation.",
+          "Local Session Chat Log: Stored locally on your machine with pre-translation text and [VISSZAVONVA] markers for recalled lines.",
+          "Notice Board Moderation: Anonymous or illicit in-game notices keep an internal author record for server moderation."
         ]
       },
       {

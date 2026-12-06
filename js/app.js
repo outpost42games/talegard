@@ -12,6 +12,7 @@
   var releaseLoadFailed = false;
   var releaseList = [];
   var lightboxIndex = 0;
+  var heroTimer = null;
 
   function resolveInitialLang() {
     try {
@@ -461,6 +462,36 @@
       });
   }
 
+  function initHeroSlideshow() {
+    var host = document.getElementById("heroSlideshow");
+    if (!host) return;
+    var shots = cfg.screenshots || [];
+    if (shots.length === 0) return;
+
+    var imgs = shots.map(function (s, idx) {
+      var img = document.createElement("img");
+      img.className = "hero-slide" + (idx === 0 ? " is-active" : "");
+      img.src = s.src;
+      img.alt = "";
+      img.setAttribute("aria-hidden", "true");
+      img.loading = idx === 0 ? "eager" : "lazy";
+      img.decoding = "async";
+      host.appendChild(img);
+      return img;
+    });
+
+    if (imgs.length <= 1) return;
+    var activeIdx = 0;
+    if (heroTimer) {
+      clearInterval(heroTimer);
+    }
+    heroTimer = window.setInterval(function () {
+      imgs[activeIdx].classList.remove("is-active");
+      activeIdx = (activeIdx + 1) % imgs.length;
+      imgs[activeIdx].classList.add("is-active");
+    }, 6500);
+  }
+
   function init() {
     var discordUrl = cfg.discordInviteUrl || "https://discord.gg/s48meUWCPr";
     var dLinks = document.querySelectorAll("[data-discord-link]");
@@ -514,6 +545,7 @@
       }
     });
 
+    initHeroSlideshow();
     applyLanguage(resolveInitialLang());
     fetchReleases();
   }
