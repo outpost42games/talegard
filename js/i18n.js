@@ -178,7 +178,7 @@ window.TALEGARD_I18N = {
       {
         h: "Adatkezelő és Kapcsolat",
         items: [
-          "Üzemeltető / Fejlesztő: Outpost 42 Games — Razolit Informatika Kft. — 2113 Erdőkertes, Bíbic utca 10.",
+          "Üzemeltető / Fejlesztő: Outpost 42 Games",
           "Adatvédelmi és adattörlési e-mail: outpost-42-games@tutamail.com",
           "Korhatár: A zárt playtest kizárólag 18. életévüket betöltött személyek számára nyitott."
         ]
@@ -220,7 +220,7 @@ window.TALEGARD_I18N = {
       }
     ],
 
-    footerCopy: "© 2026 Outpost 42 Games — Razolit Informatika Kft. — 2113 Erdőkertes, Bíbic utca 10.",
+    footerCopy: "© 2026 Outpost 42 Games",
     footerContact: "Kapcsolat & GDPR adattörlés: outpost-42-games@tutamail.com",
     footerNoCookies: "Ez a weboldal nem használ sütiket (cookies) és nem továbbít adatot harmadik fél nyomkövetőknek."
   },
@@ -400,7 +400,7 @@ window.TALEGARD_I18N = {
       {
         h: "Data Controller & Contact",
         items: [
-          "Operator / Developer: Outpost 42 Games — Razolit Informatika Kft. — 2113 Erdőkertes, Bíbic utca 10.",
+          "Operator / Developer: Outpost 42 Games",
           "Privacy & Erasure Contact: outpost-42-games@tutamail.com",
           "Age Requirement: This closed playtest is strictly restricted to users aged 18 and older."
         ]
@@ -442,7 +442,7 @@ window.TALEGARD_I18N = {
       }
     ],
 
-    footerCopy: "© 2026 Outpost 42 Games — Razolit Informatika Kft. — 2113 Erdőkertes, Bíbic utca 10.",
+    footerCopy: "© 2026 Outpost 42 Games",
     footerContact: "Contact & GDPR Erasure: outpost-42-games@tutamail.com",
     footerNoCookies: "This website uses zero cookies and sends no data to third-party trackers."
   }

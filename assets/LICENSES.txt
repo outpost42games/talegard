@@ -175,5 +175,5 @@ Games using Blender 4.2 LTS.
 --------------------------------------------------------------------------------
 All menu music (`assets/audio/music/talegard_frontier_theme.wav`, generated via
 `scripts/generate_frontier_music.py`) and procedural 2D/3D sound effects
-(`scripts/ps1_sfx.gd`) are original works created by Outpost 42 Games (Razolit
-Informatika Kft.) specifically for Talegard, with no third-party audio samples.
+(`scripts/ps1_sfx.gd`) are original works created by Outpost 42 Games
+specifically for Talegard, with no third-party audio samples.

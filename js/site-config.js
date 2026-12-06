@@ -10,7 +10,7 @@ window.TALEGARD_CONFIG = {
   siteUrl: "https://outpost42games.github.io/talegard/",
   releasesPageUrl: "https://github.com/outpost42games/talegard/releases",
   contactEmail: "outpost-42-games@tutamail.com",
-  operator: "Outpost 42 Games — Razolit Informatika Kft. — 2113 Erdőkertes, Bíbic utca 10.",
+  operator: "Outpost 42 Games",
 
   screenshots: [
     {
