@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talegard — Jogi Információk, Adatkezelés &amp; Licencek</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link display-font">
+        <img src="assets/icon.svg" alt="Talegard">
+        <span>TALEGARD</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Jogi navigáció">
+        <a id="legalBackHome" href="index.html">← Vissza a főoldalra</a>
+        <a id="navPrivacyLink" href="#privacy">Adatkezelés</a>
+        <a id="navTosLink" href="#tos">Playtest ToS</a>
+        <a id="navLicensesLink" href="#licenses">Licencek</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Nyelvválasztó">
+          <button type="button" class="lang-btn active" data-lang="hu">HU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 id="legalPageHeading" class="display-font" style="color: var(--text-gold); margin-top: 0;">Jogi Dokumentáció — Talegard</h1>
+      </div>
+    </section>
+
+    <section id="privacy" class="section">
+      <div class="container">
+        <h2 id="legalPrivacyHeading" class="display-font">1. Adatkezelési Tájékoztató (GDPR)</h2>
+        <div id="privacyBody" style="margin-top: 18px;"></div>
+      </div>
+    </section>
+
+    <section id="tos" class="section">
+      <div class="container">
+        <h2 id="legalTosHeading" class="display-font">2. Playtest Felhasználási Feltételek (ToS)</h2>
+        <div id="tosBody" style="margin-top: 18px;"></div>
+      </div>
+    </section>
+
+    <section id="licenses" class="section">
+      <div class="container">
+        <h2 id="legalLicensesHeading" class="display-font">3. Nyílt forráskódú licencek (LICENSES.txt)</h2>
+        <pre id="licensesPre" class="licenses-pre"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div id="footerCopy"></div>
+      <div id="footerContact"></div>
+      <div id="footerNoCookies" style="margin-top: 6px;"></div>
+    </div>
+  </footer>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/legal.js"></script>
+</body>
+</html>

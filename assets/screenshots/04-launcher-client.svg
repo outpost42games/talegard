@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#120d0a"/>
+  <rect x="130" y="75" width="1020" height="490" rx="8" fill="#1a130e" stroke="#8c693b" stroke-width="3"/>
+  <rect x="130" y="75" width="230" height="490" rx="8" fill="#130e0a" stroke="#4f3a28" stroke-width="2"/>
+  <text x="165" y="138" fill="#f2ca70" font-family="monospace" font-size="28" font-weight="bold">TALEGARD</text>
+  <text x="165" y="166" fill="#9f8e79" font-family="sans-serif" font-size="13">Outpost 42 Games</text>
+  <rect x="155" y="205" width="180" height="42" rx="4" fill="#3a2818" stroke="#e6bd6b" stroke-width="2"/>
+  <rect x="155" y="262" width="180" height="40" rx="4" fill="#211710" stroke="#4d3927" stroke-width="1"/>
+  <rect x="155" y="316" width="180" height="40" rx="4" fill="#211710" stroke="#4d3927" stroke-width="1"/>
+  <rect x="405" y="125" width="690" height="270" rx="6" fill="#221811" stroke="#5b432d" stroke-width="2"/>
+  <rect x="445" y="285" width="380" height="54" rx="5" fill="#785022" stroke="#f2ca70" stroke-width="2"/>
+  <text x="538" y="319" fill="#fff4db" font-family="monospace" font-size="20" font-weight="bold">JÁTÉK INDÍTÁSA</text>
+  <rect x="405" y="430" width="690" height="18" rx="4" fill="#0d0907" stroke="#4d3927" stroke-width="1"/>
+  <rect x="405" y="430" width="490" height="18" rx="4" fill="#d9a145"/>
+  <rect x="88" y="592" width="1104" height="84" rx="6" fill="#120d0a" fill-opacity="0.90" stroke="#8c693b" stroke-width="2"/>
+  <text x="122" y="628" fill="#f2ca70" font-family="monospace" font-size="24" font-weight="bold">TALEGARD LAUNCHER &amp; AUTO-UPDATER (PLACEHOLDER 04)</text>
+  <text x="122" y="657" fill="#c7b79e" font-family="sans-serif" font-size="16">Egyszeri telepítés, SHA-256 ellenőrzött frissítések és közös beállítások — cserélhető valódi képernyőképre</text>
+</svg>

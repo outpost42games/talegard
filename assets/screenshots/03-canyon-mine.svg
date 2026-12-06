@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="cave" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#f2a246" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#4e2e1b" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0d0907" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#0d0907"/>
+  <rect width="1280" height="720" fill="url(#cave)"/>
+  <path d="M0 0 L280 0 L230 560 L0 640 Z" fill="#18110d" stroke="#3c2a1d" stroke-width="3"/>
+  <path d="M1280 0 L1000 0 L1050 560 L1280 640 Z" fill="#18110d" stroke="#3c2a1d" stroke-width="3"/>
+  <rect x="270" y="90" width="42" height="510" fill="#2b1d13" stroke="#533a27" stroke-width="2"/>
+  <rect x="968" y="90" width="42" height="510" fill="#2b1d13" stroke="#533a27" stroke-width="2"/>
+  <rect x="255" y="90" width="770" height="44" fill="#2f2015" stroke="#5d422d" stroke-width="2"/>
+  <line x1="480" y1="680" x2="575" y2="390" stroke="#7d6f5d" stroke-width="6"/>
+  <line x1="800" y1="680" x2="705" y2="390" stroke="#7d6f5d" stroke-width="6"/>
+  <circle cx="640" cy="275" r="22" fill="#ffd275"/>
+  <rect x="88" y="592" width="1104" height="84" rx="6" fill="#120d0a" fill-opacity="0.88" stroke="#8c693b" stroke-width="2"/>
+  <text x="122" y="628" fill="#f2ca70" font-family="monospace" font-size="24" font-weight="bold">KANYON-BÁNYA ÉS NYERSANYAGOK (PLACEHOLDER 03)</text>
+  <text x="122" y="657" fill="#c7b79e" font-family="sans-serif" font-size="16">Szén, vas, réz, ezüst és aranybányászat alátámasztott tárnákban — cserélhető valódi képernyőképre</text>
+</svg>
