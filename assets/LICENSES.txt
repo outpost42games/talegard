@@ -58,7 +58,7 @@ CONDITIONS OF ANY KIND, either express or implied. See the License for the
 specific language governing permissions and limitations under the License.
 
 --------------------------------------------------------------------------------
-2. LIBERATION MONO BOLD (assets/fonts/ps1_mono_bold.ttf) — SIL OFL 1.1
+2. LIBERATION MONO BOLD (ps1_mono_bold.ttf) — SIL OFL 1.1
 --------------------------------------------------------------------------------
 Copyright (c) 2010 Google Corporation.
 Copyright (c) 2012 Red Hat, Inc.
@@ -159,21 +159,18 @@ URL: https://creativecommons.org/publicdomain/zero/1.0/
 
 Included asset packages and materials (no attribution legally required,
 credited here in good faith):
-- PBR textures (assets/textures/pbr/SOURCES_CC0.json):
+- PBR textures (CC0):
   weathered_planks, roof_planks, cliff_side, sandstone_cracks, terrain_red_dirt,
   rusty_metal_02, dirty_carpet, plaster_aged, cloth_sack, cobblestone_old
-- Photoscanned 3D models (assets/models/cc0_photoscanned/SOURCES_CC0.json):
+- Photoscanned 3D models (CC0):
   wine_barrel_01, wooden_crate_01, boulder_01, namaqualand_boulder_02,
   tree_stump_01
 
-All additional Phase 7-10B 3D `.glb` models and procedural PBR materials under
-`assets/models/` and `assets/textures/pbr/` were generated in-house by Outpost 42
-Games using Blender 4.2 LTS.
+All additional 3D models and procedural PBR materials were generated in-house
+by Outpost 42 Games using Blender 4.2 LTS.
 
 --------------------------------------------------------------------------------
 4. ORIGINAL IN-HOUSE AUDIO & MUSIC — OUTPOST 42 GAMES
 --------------------------------------------------------------------------------
-All menu music (`assets/audio/music/talegard_frontier_theme.wav`, generated via
-`scripts/generate_frontier_music.py`) and procedural 2D/3D sound effects
-(`scripts/ps1_sfx.gd`) are original works created by Outpost 42 Games
-specifically for Talegard, with no third-party audio samples.
+All menu music and procedural 2D/3D sound effects are original works created by
+Outpost 42 Games specifically for Talegard, with no third-party audio samples.

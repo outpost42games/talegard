@@ -128,7 +128,7 @@ window.TALEGARD_I18N = {
       ["Processzor", "4 magos x86_64 CPU (pl. i5-6400 / Ryzen 3 1200)", "6 magos CPU (i5-10400 / Ryzen 5 3600)"],
       ["Memória (RAM)", "8 GB RAM", "16 GB RAM"],
       ["Videokártya (VRAM)", "2 GB VRAM (GTX 950 / RX 460 / Vega 8 / Steam Deck)", "4 GB+ VRAM (GTX 1660 / RX 580 vagy újabb)"],
-      ["Tárhely & Hálózat", "2 GB szabad hely • stabil szélessáv (UDP 7777/7778)", "4 GB SSD • vezetékes vagy alacsony pingű kapcsolat"]
+      ["Tárhely & Hálózat", "2 GB szabad hely • stabil szélessávú internetkapcsolat", "4 GB SSD • vezetékes vagy alacsony pingű kapcsolat"]
     ],
 
     changelogTitle: "Élő Változásnapló",
@@ -187,7 +187,7 @@ window.TALEGARD_I18N = {
         h: "EU Infrastruktúra és Adatbiztonság",
         items: [
           "Adatbázis és Auth: Supabase (West EU – Írország), szigorított Row Level Security (RLS) védelemmel; az e-mail címed kizárólag a saját fiókod és a szerver számára érhető el.",
-          "Játékszerver: Oracle Cloud VPS (Frankfurt, EU). A játékos-kapcsolat ENet DTLS 1.2+ tanúsítvánnyal titkosított (7777/UDP).",
+          "Játékszerver: EU-ban (Frankfurt) működő dedikált szerver. A játékos-kapcsolat ENet DTLS 1.2+ tanúsítvánnyal titkosított.",
           "Munkamenet-token: A 'Maradj bejelentkezve' alapértelmezetten KI van kapcsolva; kikapcsolt állapotban vagy kijelentkezéskor semmilyen belépési token nem marad a lemezre mentve."
         ]
       },
@@ -197,7 +197,7 @@ window.TALEGARD_I18N = {
           "DeepL Free API: A szerveroldali fordító kizárólag IC szövegeket (beszéd, /me, /do, /place, /status, /setdesc, Hirdetőfal, /ad) továbbít fordításra; a cache bejegyzések 30 nap után automatikusan törlődnek.",
           "A közeli OOC (/b) üzenetek és a privát admin /pm üzenetek SOHA nem kerülnek kiküldésre a DeepL API-nak.",
           "Kötelező helyi Session Chat Log: A kliens a saját gépeden naplózza az eredeti (DeepL előtti) szövegeket; a visszavont üzenetek [VISSZAVONVA] jelöléssel maradnak a naplóban.",
-          "Hirdetőfal (author_real): A névtelen/illegális hirdetések valódi szerzője moderációs okokból rögzítésre kerül az adminisztrátorok számára."
+          "Hirdetőfal moderáció: A névtelen/illegális hirdetések valódi szerzője moderációs okokból rögzítésre kerül az adminisztrátorok számára."
         ]
       },
       {
@@ -350,7 +350,7 @@ window.TALEGARD_I18N = {
       ["Processor", "Quad-core x86_64 CPU (e.g. i5-6400 / Ryzen 3 1200)", "6-core CPU (i5-10400 / Ryzen 5 3600)"],
       ["Memory (RAM)", "8 GB RAM", "16 GB RAM"],
       ["Graphics (VRAM)", "2 GB VRAM (GTX 950 / RX 460 / Vega 8 / Steam Deck)", "4 GB+ VRAM (GTX 1660 / RX 580 or newer)"],
-      ["Storage & Network", "2 GB free space • stable broadband (UDP 7777/7778)", "4 GB SSD • wired or low-latency connection"]
+      ["Storage & Network", "2 GB free space • stable broadband internet connection", "4 GB SSD • wired or low-latency connection"]
     ],
 
     changelogTitle: "Live Changelog",
@@ -409,7 +409,7 @@ window.TALEGARD_I18N = {
         h: "EU Infrastructure & Security",
         items: [
           "Database & Auth: Supabase (West EU – Ireland) with strict Row Level Security; your email address is readable only by your own account and the dedicated server.",
-          "Game Server: Oracle Cloud VPS (Frankfurt, EU), secured via ENet DTLS 1.2+ certificate pinning (7777/UDP).",
+          "Game Server: EU-based dedicated server (Frankfurt), secured via ENet DTLS 1.2+ certificate pinning.",
           "Client Session Tokens: 'Keep me signed in' defaults to OFF; when unchecked or upon sign-out, no access/refresh tokens are saved on disk."
         ]
       },
@@ -419,7 +419,7 @@ window.TALEGARD_I18N = {
           "DeepL Free API: Server-side translation is used only for IC dialogue, /me, /do, /place, /status, /setdesc, Notice Board, and /ad (30-day cache TTL).",
           "Proximity OOC (/b) and private admin /pm messages are NEVER sent to the DeepL API.",
           "Mandatory Local Session Log: Stored locally with original pre-DeepL text and [VISSZAVONVA] (recalled) markers.",
-          "Notice Board Moderation: Anonymous/illegal notices retain author_real for server moderation."
+          "Notice Board Moderation: Anonymous/illegal notices retain the real author internally for server moderation."
         ]
       },
       {
